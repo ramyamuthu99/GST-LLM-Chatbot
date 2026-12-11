@@ -1,0 +1,88 @@
+Page 9 of 47
+
+FAQ on Simplified Registration Schemes for ECO Sellers
+S.
+No.
+Question
+Answer
+1.
+What
+is
+the
+simplified
+registration scheme
+for sellers supplying
+goods
+through
+electronic commerce
+operators (ECOs)?
+The Simplified Registration Mechanism for small
+sellers on the electronic commerce operators’
+platform is an optional registration scheme for such
+suppliers, inter alia, with the following features:
+•
+Sellers intending to pass ITC less than Rs. 2.5
+lakh in a month (excluding stock transfer) can
+declare ECO’s warehouse as their principal
+place of business (PPoB) in the State/UT in
+which they do not have physical presence.
+•
+Mandatory
+biometric
+based
+Aadhaar
+authentication and physical verification in
+their home State.
+•
+Registration under this scheme shall be used
+for supplying goods exclusively through
+ECO’s platform.
+•
+Single registration against a PAN can be
+obtained in a State/UT.
+•
+Registration
+to
+be
+sought
+on
+prior
+concurrence from ECO for declaring it’s
+warehouse as PPoB.
+2.
+What
+conditions
+must be fulfilled to
+obtain
+registration
+under the scheme?
+The following conditions must be met to obtain
+registration under the scheme:
+• The person must intend to make supplies of
+goods
+only
+through
+electronic
+commerce
+operators, who are required to collect tax at
+source under section 52 of the CGST Act, 2017.
+Thus, non-ECO supplies can not be made
+through such registration.
+• The total output tax liability comprising Central
+tax, State or Union territory tax and integrated
+tax on supplies made to registered persons, other
+than to those persons registered on the same
+PAN, must not exceed Rs. 2.5 lakh per month.
+• The electronic commerce operator must give
+consent to the registered person for declaring his
+warehouse as the Principal Place of Business
+(PPoB).
+3.
+How can I apply for
+registration
+under
+the scheme?
+• You need to apply in FORM GST REG-01 on the
+common portal for registration in a State or
+Union territory opting for registration under rule
+14B of CGST Rules, 2017.

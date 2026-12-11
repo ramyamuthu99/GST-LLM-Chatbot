@@ -1,0 +1,14 @@
+on GST Portal, if blocked on non-filing of two or more GSTR 3B returns, cannot use their
+GSTIN as Consignor, Consignee or transporter to generate EWB and update transporter
+details.
+Frequently
+Asked
+Questions:
+FAQ
+can
+be
+accessed
+via
+link
+https://tutorial.gst.gov.in/userguide/returns/index.htm#t=FAQs_unblockingewaybill.
+htm

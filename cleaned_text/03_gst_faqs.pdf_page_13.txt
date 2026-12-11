@@ -1,0 +1,52 @@
+Page 13 of 47
+
+FAQs on Refunds
+Sl.
+No
+Question
+Answer
+1.
+What are the key changes
+being introduced in the
+refund mechanism?
+• The existing refund mechanism is being
+modified to provide for time-bound and
+automated processing of refund claims in
+specified categories on the basis of risk
+analysis by the system, so as to enhance ease
+of doing business, improve transparency and
+expedite the processing of refund claims to
+ease the working capital requirement of the
+taxpayers. The changes are being introduced
+in 2 phases as per readiness of the system.
+• Phase I: There shall be reduction of time limit
+for acknowledgement or deficiency memo
+from 15 to 10 days, and in case, no action is
+taken by the officer in 10 days, the
+application
+will
+be
+deemed
+to
+be
+acknowledged and the acknowledgement
+will be given by the system.
+• There will be automated sanctioning of
+provisional refund, to the extent of 90% of
+the refund amount claimed, by the system
+for acknowledged low-risk refund claims
+pertaining to zero-rated supplies or inverted
+duty structure.
+• There will be automated sanctioning of final
+refund by the system in case of refund claim
+on account of any balance in electronic cash
+ledger.
+• Phase II: Auto acknowledgement of refund
+application shall be done by the system after
+validation of information in the refund
+application.
+• In case of any mismatch, the system would
+communicate the error(s) to the taxpayer for
+rectification of the errors and filing of a fresh
+application. However, in case the validation
+failure reoccurs, the application may be

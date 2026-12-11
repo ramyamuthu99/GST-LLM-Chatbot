@@ -1,0 +1,54 @@
+--- Page 4 ---
+261
+G S T R -
+5A
+Monthly re-
+turn for a per-
+son
+supply-
+ing OIDAR
+services from
+a place out-
+side India to
+a non-taxable
+online recipi-
+ent
+Supplier
+of
+OIDAR Ser-
+vices
+20th of the
+next month
+GSTR-6
+Monthly re-
+turn for an
+Input Service
+Distributor
+(ISD)
+Input Service
+Distributor
+13th of the
+next month
+GSTR-7
+Monthly re-
+turn for au-
+thorities de-
+ducting tax at
+source
+Tax Deductor
+10th of the
+next month
+GSTR-8
+M o n t h l y
+statement for
+E-Commerce
+Operator de-
+picting
+sup-
+plies effecting
+through it.
+E-Commerce
+Operator
+10th of the
+next month
+Returns in GST

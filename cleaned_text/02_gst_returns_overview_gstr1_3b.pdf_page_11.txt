@@ -1,0 +1,37 @@
+268
+GST FLYERS
+2.
+The process of ITC Matching begins after the due
+date for filing of the return (20th). This is carried out
+by GSTN.
+3.
+The details of every inward supply furnished by the
+taxable person (i.e. the “recipient” of goods and/or
+services) in form GSTR-2 shall be matched with the
+corresponding details of outward supply furnished by
+the corresponding taxable person (i.e. the “supplier”
+of goods and / or services) in his valid return. A return
+may be considered to be a valid return only when the
+appropriate GST has been paid in full by the taxable
+person as shown in such return for a given tax period.
+4.
+In case the details match, then the ITC claimed by
+the recipient in his valid returns shall be considered
+as finally accepted and such acceptance shall be
+communicated to the recipient. Failure to file valid
+return by the supplier may lead to denial of ITC in
+the hands of the recipient.
+5.
+In case the ITC claimed by the recipient is in
+excess of the tax declared by the supplier or where
+the details of outward supply are not declared by
+the supplier in his valid returns, the discrepancy
+shall be communicated to both the supplier and the
+recipient. Similarly, in case, there is duplication of
+claim of ITC, the same shall be communicated to
+the recipient.
+6.
+The recipient will be asked to rectify the discrepancy
+of excess claim of ITC and in case the Supplier has
+not rectified the discrepancy communicated in his
+valid returns for the month in which discrepancy is

@@ -1,0 +1,30 @@
+Page 42 of 47
+
+Q22. Who is eligible to avail the special procedure being provided regarding time of
+payment of tax and valuation of O&M services?
+Ans. The special procedure being provided under Section 148 of CGST Act applies to a
+registered person who is a concessionaire under a TOT Concession Agreement with the
+Central Government, State Government, Union territory, local authority, Governmental
+Authority or Government Entity, wherein the concessionaire is required to supply
+Operations & Maintenance (O&M) services of the road or highway and the expenditure
+towards such services is adjusted out of the upfront concession fee paid by the said
+concessionaire.
+Q23. Why this special procedure has been prescribed for valuation and taxability of
+O&M services provided under TOT model?
+Ans. The value for O&M services is not generally determinable in a TOT project, where
+the upfront consideration paid by the concessionaire to the concessioning authority is
+adjusted for the expected cost to be incurred for O&M services to be provided by the
+concessionaire.
+Q24. When does the liability to pay GST arise with respect to such O&M services?
+Ans. GST is required to be paid by the concessionaire in a tax period in which the
+expenses incurred for O&M services are debited/ charged from the Escrow Account being
+maintained for collection of the toll proceeds by the Concessionaire.
+Q25. How the value of O&M services on which GST is payable is ascertained?
+Ans. The methodology proposed to determine the value of O&M services is linked to
+the periodic actual expenditure incurred towards O&M services by the concessionaire
+which is charged/debited from the Escrow Account maintained with the concessioning
+authority (NHAI). For example, if ₹100 is actually incurred towards O&M services by the
+concessionaire and the same amount is debited from the Escrow Account in a particular
+tax period, GST shall be discharged on ₹100 at the applicable rate.
+Q26. Is GST on the entire O&M component required to be paid at the commencement
+of the concession period?

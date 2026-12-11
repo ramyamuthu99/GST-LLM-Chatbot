@@ -1,0 +1,39 @@
+Page 35 of 47
+
+12. Is the supplier required to take registration under GST for supply of waste and scrap
+of plastics, waste and scarp of tyres, electrical and electronics waste and scrap and
+used cooking oil?
+
+The supplier is required to take registration under GST when the aggregate turnover
+crosses the threshold limit prescribed under Section 22 of the CGST Act, 2017. Once the
+threshold is crossed, the supplier must obtain registration and the TDS provisions will
+apply to subsequent supplies made to registered persons.
+
+13. If the supplier of waste and scrap of plastics, waste and scarp of tyres, electrical and
+electronics waste and scrap and used cooking oil is below the threshold limit and is
+unregistered, is the recipient still required to pay tax under RCM?
+
+Yes. The recipient who is a registered person is required to pay GST under RCM on the
+supply received from an unregistered person, even if the unregistered supplier is below
+the threshold limit for registration.
+
+14.What are the compliance obligations of the recipient (buyer) of waste and scrap of
+plastics, waste and scarp of tyres, electrical and electronics waste and scrap and used
+cooking oil under this mechanism?
+
+The recipient (buyer) who is a registered person is required to:
+(i) deduct TDS at 2% on purchases of such specified waste and scrap from
+registered suppliers and file the TDS return in Form GSTR-7;
+(ii)
+issue a TDS certificate to the supplier in accordance with the rules
+prescribed;
+(iii) pay GST under RCM on purchases of these items from unregistered suppliers
+and report the same in the return.
+
+15. What are the recommendations of 57th GST Council with regards to Psyllium seeds
+(Isobgul/ Isobgol)?
+
+In order to remove the ambiguity and provide clarity, 57th GST Council has
+recommended to create a separate entry for Psyllium seeds (Isobgul/Isobgol),
+irrespective of whether it is fresh, chilled, frozen or dried, in the notification No.
+10/2025-Central Tax (Rate), dated 17.09.2025, which prescribes Nil rate of GST.

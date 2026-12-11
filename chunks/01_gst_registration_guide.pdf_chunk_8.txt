@@ -1,0 +1,26 @@
+1.1.2. Case 2: You have forgotten your password-
+
+• Go to GST portal www.gst.gov.in
+• Click on login button.
+
+
+--- Page 5 ---
+Welcome Kit
+
+5 of 33
+
+
+• You can find “Forget Password” button at the bottom of the page, click on the same.
+(Highlighted in red).
+• The next page will open. In that page, submit your username. Then click on “Generate
+OTP” button.
+• You will receive an OTP on your registered email id and registered mobile number.
+• Enter your OTP in the given space and click on submit button.
+• Enter “New Password” in the given box. Then, re-enter the same password. The
+password should be of 8 to 15 characters which should comprise of at least one number,
+one special character, one upper case and one lower case letter. Then, click on the
+‘Submit’ button.
+• You will receive a confirmation that your password has been reset successfully on your
+registered email id.
+
+1.2 Registering your Digital Signature Certificate (DSC)

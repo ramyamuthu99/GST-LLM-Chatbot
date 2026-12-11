@@ -1,0 +1,19 @@
+7 of 33
+
+
+1.3.1. The procedure for the amendment of Non-Core fields is as follows:
+
+• Login to the GST Portal with your User ID and Password.
+• Under Services tab, click Registration → Amendment of Registration Non - Core Fields.
+• The application for change is displayed and Non-Core fields are available in editable form.
+• Select the appropriate tab which you want to change / amend.
+• After doing changes, click on Verification Tab.
+• Select the Authorized Signatory from the drop down.
+• Enter the Place.
+• After the application is filled, you have to authenticate the application or digitally sign the
+same  using DSC or EVC.
+• A message will be displayed showing that the submission is successful.
+• You will receive an Acknowledgement within 15 minutes on registered Email ID and
+Mobile number. Also, the email and message containing ARN and intimation about
+successful filing of application form for Amendment of  Non-Core fields will be sent to
+Primary Authorized Signatory.

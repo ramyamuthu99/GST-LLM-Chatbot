@@ -1,0 +1,67 @@
+Page 28 of 47
+
+S. No.
+Question
+Answer
+He shall allow the conveyance and the goods to
+pass through unhindered and shall transmit the
+information, to the officer having jurisdiction
+over the supplier or the recipient, as the case may
+be.
+For example, goods moving from State A to State B are
+intercepted in State C, and an incorrect HSN is noticed
+in the e-way bill. The officer of State C shall allow the
+vehicle to proceed and transmit the information to the
+jurisdictional officer of State A or State B.
+4.
+Where
+no
+information
+relating
+to
+the
+consignment
+has
+been
+furnished
+electronically
+(i.e. no e-way bill has been
+generated), or conveyance
+is
+not
+carrying
+the
+prescribed documents, can
+an officer detain or seize
+goods
+in
+transit
+irrespective of where the
+supplier or recipient is
+located?
+Yes. Where no information relating to the
+consignment has been furnished electronically
+(i.e. no e-way bill has been generated), or the
+person in charge of the conveyance is not carrying
+the prescribed documents, the authorised officer
+may inspect the goods and may detain or seize
+them in accordance with section 129, even where
+neither the supplier nor the recipient is located in
+his State or Union territory.
+For example, a truck carrying goods valued at ₹5 lakh
+passes through State C without an e-way bill and
+without any invoice or delivery challan showing the
+origin and destination of the goods. The officer of State
+C may detain or seize such goods.
+5.
+Can goods or conveyances
+in transit be confiscated
+under section 130 of the
+CGST Act, 2017?
+No. section 130 shall apply only to cases other
+than those in transit. Goods and conveyances in
+transit shall be dealt with only under section 129,
+read with section 68.
+Further, goods and conveyances in transit shall
+not be detained or seized for any reason other
+than those specified under section 68.

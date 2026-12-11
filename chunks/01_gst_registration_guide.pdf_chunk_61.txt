@@ -1,0 +1,26 @@
+Having this portal has the following advantages:
+•
+Enable the user to lodge his complaint and raise tickets himself.
+•
+To provide all required information and reducing to and fro communication between
+Helpdesk and the tax payers, helping to reach a faster resolution.
+•
+Enable the tax payer to check the progress of resolution of his complaint by using the
+ticket number (acknowledgement number generated after a complaint is lodged).
+•
+Check the resolution comments in case the complaint/ticket is closed.
+•
+Based on selection of category/subject and sub-category, portal provides relevant
+FAQ/pages of user manual or a video if available to help the user resolve the problem
+faced by him.
+5.3. How to raise grievance and track status of grievance raised on the Grievance
+Redressal Portal for GST
+
+Helpdesk Link: https://selfservice.gstsystem.in
+When you click on the link, you will see a box.
+
+
+--- Page 30 ---
+Welcome Kit
+
+30 of 33

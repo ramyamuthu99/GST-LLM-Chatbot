@@ -1,0 +1,83 @@
+Page 6 of 47
+
+FAQ on cancellation of GST registration
+S.No.
+Question
+Answer
+1.
+I am registered under GST.
+In what circumstances can
+I apply for cancellation of
+my GST registration?
+Cancellation of GST registration can be applied for in the
+following circumstances:
+• Your business has been completely discontinued,
+closed down, or transferred fully for any reason.
+• There is a change in the constitution of the
+business resulting in a new PAN.
+• Your business has been amalgamated, demerged,
+or disposed of.
+• You are no longer liable to be registered.
+
+2.
+How should I apply for
+cancellation of my GST
+registration?
+1. You can submit your application online in FORM
+GST REG-16 by following these steps:
+• Go
+to
+the
+official
+GST
+Portal
+https://www.gst.gov.in/ and log in using your valid
+credentials.
+• Go to Services > Registration > Application for
+Cancellation of Registration (FORM GST REG-
+16).
+• Provide the reason for cancellation, the date from
+which you want the registration to be cancelled,
+details of your closing stock, and any tax
+liabilities associated with it.
+• Submit the Application- Verify the details using a
+Digital Signature Certificate (DSC) or Electronic
+Verification Code (EVC) and submit the form
+2. Once submitted, an ARN (Application Reference
+Number) will be generated. You can track the status
+on the portal.
+3.
+Is there any specific time
+limit in which I should
+apply for cancellation of
+my GST registration?
+1. Yes, you should file an application for cancellation of
+your registration within 30 days of occurrence of
+event warranting cancellation of your registration.
+2. However, in the event of death of a sole proprietor,
+there is no such time limit for filing application of
+cancellation of registration.
+4.
+What are the conditions
+which need to be fulfilled
+for
+enabling
+auto-
+acceptance
+of
+my
+application
+for
+cancellation
+of
+registration?
+The following conditions need to be satisfied for the
+auto-acceptance of application for cancellation of
+registration viz; -
+i.
+Furnishing of all the returns due for filing on or
+before date of application for cancellation.
+ii.
+Payment of any due tax, interest or penalty,
+which has not been stayed by any court, Tribunal
+or Appellate Authority.

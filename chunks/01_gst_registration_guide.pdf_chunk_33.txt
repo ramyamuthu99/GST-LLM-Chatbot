@@ -1,0 +1,26 @@
+--- Page 18 ---
+Welcome Kit
+
+18 of 33
+
+
+business ledgers (sales ledger and purchase ledger) and other value added services around
+the same. This is a paid facility.
+The list of GSPs empanelled with GSTN can be found on the following link:
+https://www.gstn.org/ecosystem/index.php
+You can avail the services from any GSP of your choice.
+
+3.4. Tracking taxpayer details on the basis of GSTIN/ UIN/ PAN
+
+You can search a taxpayer on the GST Portal by entering the GSTIN/ UIN/ PAN of the
+taxpayer. The following details can be obtained:
+• Legal Name of Business
+• Trade Name
+• Centre Jurisdiction / State Jurisdiction
+• Date of registration
+• Constitution of Business
+• Taxpayer Type
+• GSTIN / UIN Status
+• Date of Cancellation
+• Nature of Business Activities
+• Return filing table

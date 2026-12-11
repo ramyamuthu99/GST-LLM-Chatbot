@@ -1,0 +1,18 @@
+provisional refund, to the extent of 90% of
+the refund amount claimed,  by the system
+for acknowledged low-risk refund claims
+pertaining to zero-rated supplies or inverted
+duty structure.
+• There will be automated sanctioning of final
+refund by the system in case of refund claim
+on account of any balance in electronic cash
+ledger.
+• Phase II: Auto acknowledgement of refund
+application shall be done by the system after
+validation of information in the refund
+application.
+• In case of any mismatch, the system would
+communicate the error(s) to the taxpayer for
+rectification of the errors and filing of a fresh
+application. However, in case the validation
+failure reoccurs, the application may be

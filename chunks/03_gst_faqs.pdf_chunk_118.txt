@@ -1,0 +1,12 @@
+the upfront consideration paid by the concessionaire to the concessioning authority is
+adjusted for the expected cost to be incurred for O&M services to be provided by the
+concessionaire.
+Q24. When does the liability to pay GST arise with respect to such O&M services?
+Ans. GST is required to be paid by the concessionaire in a tax period in which the
+expenses incurred for O&M services are debited/ charged from the Escrow Account being
+maintained for collection of the toll proceeds by the Concessionaire.
+Q25. How the value of O&M services on which GST is payable is ascertained?
+Ans. The methodology proposed to determine the value of O&M services is linked to
+the periodic actual expenditure incurred towards O&M services by the concessionaire
+which is charged/debited from the Escrow Account maintained with the concessioning
+authority (NHAI). For example, if ₹100 is actually incurred towards O&M services by the

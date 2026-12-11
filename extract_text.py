@@ -1,52 +1,64 @@
 
 import fitz
+import re
 from pathlib import Path
 
-# 1. Define the input and output folders
-input_folder = Path("gst_data")
-output_folder = Path("extracted_text")
+# Folder containing original GST PDFs
+PDF_FOLDER = Path("gst_data")
 
-# 2. Create output folder if it does not exist
-output_folder.mkdir(exist_ok=True)
+# Folder where cleaned text will be saved
+OUTPUT_FOLDER = Path("cleaned_text")
 
-# 3. Find all PDF files inside gst_data
-pdf_files = list(input_folder.glob("*.pdf"))
+OUTPUT_FOLDER.mkdir(exist_ok=True)
+
+
+def clean_text(text):
+
+    # Remove extra spaces
+    text = re.sub(r"[ \t]+", " ", text)
+
+    # Remove excessive blank lines
+    text = re.sub(r"\n{3,}", "\n\n", text)
+
+    # Remove unwanted spaces around newlines
+    text = re.sub(r" *\n *", "\n", text)
+
+    return text.strip()
+
+
+# Find all PDF files
+pdf_files = list(PDF_FOLDER.glob("*.pdf"))
 
 if not pdf_files:
-    print("No PDF files found in the gst_data folder.")
+    print("No PDF files found in gst_data folder.")
 
 else:
-    # 4. Process each PDF file
     for pdf_file in pdf_files:
 
-        print(f"\nReading: {pdf_file.name}")
+        print(f"\nProcessing: {pdf_file.name}")
 
-        # Open the PDF
-        document = fitz.open(pdf_file)
+        pdf = fitz.open(pdf_file)
 
-        extracted_content = []
+        for page_number, page in enumerate(pdf, start=1):
 
-        # 5. Read each page
-        for page_number, page in enumerate(document, start=1):
+            # Extract text from each page
+            raw_text = page.get_text("text")
 
-            page_text = page.get_text("text")
+            # Clean extracted text
+            cleaned = clean_text(raw_text)
 
-            # Add page number and text
-            if page_text.strip():
-                extracted_content.append(
-                    f"\n--- Page {page_number} ---\n{page_text}"
-                )
+            # Save each page separately
+            output_file = OUTPUT_FOLDER / (
+                f"{pdf_file.stem}_page_{page_number}.txt"
+            )
 
-        # 6. Save extracted text into a TXT file
-        output_file = output_folder / f"{pdf_file.stem}.txt"
+            output_file.write_text(
+                cleaned,
+                encoding="utf-8"
+            )
 
-        with open(output_file, "w", encoding="utf-8") as file:
-            file.write("\n".join(extracted_content))
+        pdf.close()
 
-        print(f"Saved: {output_file}")
-        print(f"Total pages: {len(document)}")
-        print(f"Pages containing text: {len(extracted_content)}")
+        print(f"Completed: {pdf_file.name}")
 
-        document.close()
-
-    print("\nPDF text extraction completed!")
+print("\nPDF extraction and cleaning completed!")

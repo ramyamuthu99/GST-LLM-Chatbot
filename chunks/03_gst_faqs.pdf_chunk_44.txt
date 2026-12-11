@@ -1,0 +1,36 @@
+driven and there will be no officer interface at
+this stage.
+8.
+What is the revised timeline
+for issuing the provisional
+refund order?
+The provisional refund order in FORM GST
+RFD-04 is proposed to be issued within three
+working days by the system from the date of
+acknowledgement.
+9.
+How would a low-risk
+refund claim be processed
+subsequent to automated
+provisional refund?
+Once the system grants provisional refund in a
+low-risk refund application, the application
+shall move to the proper officer for scrutiny and
+issuance of final refund order in FORM GST
+RFD-06.
+10.
+What happens if a refund
+application is not classified
+as low‑risk?
+If a refund application is not classified as low-
+risk, it shall be scrutinized by the proper officer
+after acknowledgement, for the purpose of
+sanction of provisional refund (in case of refund
+claims on account of zero-rated supplies and
+inverted duty structure) and subsequent
+processing of final refund.
+11.
+What is the prescribed time
+limit
+for
+issuance

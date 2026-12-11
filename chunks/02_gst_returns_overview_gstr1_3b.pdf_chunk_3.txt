@@ -1,0 +1,45 @@
+--- Page 2 ---
+259
+Rs. 1.5 Crore. Further, GST Council has recommended to
+postpone the date of filing of Forms GSTR-2 and GSTR-3
+for all normal tax payers, irrespective of turnover, till further
+announcements are made in this regard.
+All the returns are to be filed online. Returns can be filed
+using any of the following methods:
+1.
+GSTN portal (www.gst.gov.in )
+2.
+Offline utilities provided by GSTN
+3.
+GST Suvidha Providers (GSPs). If a tax payer is
+already using the services of an ERP providers such
+as Tally, SAP, Oracle etc, there is a high likelihood
+that these ERP providers would provide inbuilt
+solutions in the existing ERP systems.
+Following table lists the various types of returns under GST
+Law.
+Return
+Description
+Who Files?
+S t a n d a r d
+Date for fil-
+ing
+G S T R -
+1*
+Statement of
+Outward sup-
+plies of Goods
+or Services
+Normal Reg-
+istered  Person
+10th of the
+next month
+G S T R -
+2*
+Statement of
+Inward sup-
+plies of Goods
+or services
+Normal Reg-
+istered person
+15th of the

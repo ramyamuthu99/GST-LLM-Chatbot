@@ -1,0 +1,21 @@
+--- Page 1 ---
+258
+GST FLYERS
+Chapter Thirty Two
+Returns in GST
+The basic features of the return mechanism in GST
+includes electronic filing of returns, uploading of invoice
+level information, auto-population of information relating
+to input tax credit from returns of supplier to that of
+recipient, invoice level information matching and auto-
+reversal of input tax credit in case of mismatch. The returns
+mechanism is designed to assist the taxpayer to file returns
+and avail ITC.
+Under GST, a regular taxpayer needs to furnish monthly
+returns and one annual return. There are separate returns
+for a taxpayer registered under the composition scheme,
+non-resident taxpayer, taxpayer registered as an Input
+Service Distributor, a person liable to deduct or collect the
+tax (TDS/TCS), a person granted Unique Identification
+Number. It is important to note that a taxpayer is NOT
+required to file all the types of returns. In fact, taxpayers

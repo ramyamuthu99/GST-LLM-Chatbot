@@ -1,0 +1,65 @@
+Welcome Kit
+
+16 of 33
+
+
+3. GST Services
+
+3.1. Facilities provided at GST portal
+
+The GST Portal provides you a number of services. The list of services available on the GST
+Portal are provided below:
+Application for Registration :
+•
+Normal Taxpayer,
+•
+Input Service Distributor
+•
+Casual Dealer
+Opting out of
+Composition
+Scheme (GST CMP-
+04)
+Claim refund
+(RFD-01)
+Application for GST Practitioner
+Filing GST Returns
+Furnish Letter of
+Undertaking (LUT) (RFD-11)
+Opting for composition scheme
+(GST CMP- 02)
+Payment of GST
+•
+Create Challan
+•
+Track payment
+status
+Tracking Refund Status
+Declaration for intimation of ITC
+reversal/payment of tax on
+stock in Form GST ITC-03
+Search Taxpayers
+from GSTIN/
+UIN/PAN
+Viewing E- Ledgers:
+•
+E- Cash Ledger
+•
+E- Liability register
+•
+E – Credit Ledger
+Application for Amendment in
+Registration Particulars
+(FORM GST REG-14)
+
+Application for
+Advance Ruling
+(FORM GST ARA -01)
+
+Track Application Status
+
+3.2. Free Accounting and Billing Software provided by Government
+
+The Government has offered free accounting and billing software from 8 providers to
+MSMEs with annual turnover of up to ` 1.5 crore. The software providers offer basic features
+like sale/ purchase/ cash ledger, inventory management, supplier/ customer masters,

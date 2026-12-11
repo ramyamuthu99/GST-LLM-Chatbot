@@ -1,0 +1,48 @@
+Welcome Kit
+
+22 of 33
+
+
+GSTR- 10
+Final Return
+All Taxpayers
+Once, when
+GST
+Registration is
+cancelled or
+surrendered
+Within three
+months of the
+date of
+cancellation or
+date of
+cancellation
+order,
+whichever is
+later.
+
+Return filing is mandatory, even if the taxpayer has not done any business. For ease of NIL
+return filing (No sales and No purchases) one click NIL return filing has been provided. Very
+soon SMS based NIL return filing will also be introduced.
+
+4.2. How to create challan and make payment
+
+You are collecting GST on behalf of the Government and it is your legal duty to deposit the
+taxes collected from your buyers to the Government. Payment of taxes is done using
+Challan. The step by step process of making GST payments is provided below:
+• Login to the GST Portal. Enter your username, password, and captcha code.
+• Once you log in, go to Services > Payments > Create Challan.
+• Enter the amounts and select the method of payment i.e. e-payment, over the counter or
+NEFT/RTGS. Click on Generate Challan once all the details have been filled in.
+• There are 3 methods of payment here:
+a) Internet banking of authorized banks
+b) Over the counter payment through authorized banks
+c) Payment through NEFT/RTGS from any bank
+• A summary page will appear containing all the details of the challan. Select the ‘Mode of
+Payment’. You can either choose ‘Over The Counter’ to make payment by going to the
+bank in person or choose ‘E-Payment’, ‘NEFT/ RTGS to make online GST Payment. Click
+on ‘MAKE PAYMENT’.
+• Make an online payment of GST through Net-Banking or take a printout of the challan
+and make payment in Bank.
+• Once the payment is made, you will receive a challan containing all the details of tax paid.
+Thereafter, the tax paid will be credited to the cash ledger account of the taxpayer.

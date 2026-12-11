@@ -1,0 +1,25 @@
+4.4.2. Modes of e-Way bill generation
+
+• Various Modes of Generating e-Way Bill
+i.
+Web (Online)
+ii. Android App - The IMEI of the phone and the registered mobile number has to be
+given
+iii. SMS based (through registered Mobile Number)
+iv. Excel based upload is provided for bulk generation
+• If the e-Way Bill is generated with wrong information it can be cancelled and new e-Way
+Bill can be generated.
+• Provision for cancellation of e-Way Bill within 24 hours by the person who have generated
+the e-Way Bill.
+• The Recipient can reject the e-Way Bill within 72 hours of generation.
+• Alert messages are also issued to the Users through Online and SMS.
+
+
+--- Page 26 ---
+Welcome Kit
+
+26 of 33
+
+
+
+4.4.3. Contents, validity of e-Way bill

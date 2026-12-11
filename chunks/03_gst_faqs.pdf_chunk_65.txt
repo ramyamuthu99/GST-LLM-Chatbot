@@ -1,0 +1,27 @@
+For instance, the following two scenarios can be
+considered to understand the difference:
+Case A: A manufacturer procures inputs taxed
+at 18% and makes output supplies taxed at 5%.
+He also avails ITC on input services such as
+professional services taxed at 18%. As the rate of
+tax on inputs is higher than the rate of tax on
+output supplies, inverted duty structure exists.
+ITC on input services availed on or after 1st
+November, 2026 shall be included in "Net ITC"
+for computation of refund.
+Case B: A supplier procures inputs taxed at 5%
+and makes output supplies taxed at 5%, but
+avails input services taxed at 18%. As there is no
+inversion between the rate of tax on inputs and
+the rate of tax on output supplies, the supplier is
+not eligible for refund on account of inverted
+duty structure merely because the rate of tax on
+input services is higher.
+4.
+In
+which
+categories
+of
+refund will ITC on capital
+goods be considered?
+ITC on capital goods shall be considered in the

@@ -1,0 +1,42 @@
+--- Page 8 ---
+265
+GSTR-5
+Non Resident
+Taxable
+Per-
+son to file every
+month
+Jul-Dec 2017 31st Jan 2018
+G S T R -
+5A
+Taxpayers sup-
+plying OIDAR
+services
+from
+a place out-
+side India to
+a
+non-taxable
+online recipient
+Jul-Dec 2017 31st Jan 2018
+GSTR-6
+Input
+Service
+Distributor
+Jul 2017
+31st
+Dec
+2017
+Note:  Due dates have not been notified for GSTR-2 and
+GSTR-3 for any of the months. That is, a taxpayer need not
+file GSTR-2 and GSTR-3 for any of the months from July
+2017 until a notification is issued in this regard mentioning
+the due dates. Till such time, Form GSTR-3B is required
+to be filed by tax payers instead of Form GSTR-3.
+Revision of Returns:
+The mechanism of filing of revised returns for any
+correction of errors/omissions has been done away with.
+The rectification of errors/omissions is allowed in the
+return for subsequent month(s). However, no rectification
+is allowed after furnishing of the return for the month of
+Returns in GST

@@ -1,0 +1,6 @@
+bank in person or choose ‘E-Payment’, ‘NEFT/ RTGS to make online GST Payment. Click
+on ‘MAKE PAYMENT’.
+• Make an online payment of GST through Net-Banking or take a printout of the challan
+and make payment in Bank.
+• Once the payment is made, you will receive a challan containing all the details of tax paid.
+Thereafter, the tax paid  will be credited to the cash ledger account of the taxpayer.

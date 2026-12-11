@@ -1,0 +1,4 @@
+The Grievance Redressal Portal for GST has been designed for lodging complaints by
+taxpayers. It has been designed in a manner that the user can explain issues faced and
+upload screenshots of pages where they faced the problem, for quick diagnosis and
+redressal of grievances.

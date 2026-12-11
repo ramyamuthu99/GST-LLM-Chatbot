@@ -1,0 +1,44 @@
+Welcome Kit
+
+29 of 33
+
+
+CBIC Portal: http://www.cbic.gov.in/htdocs-cbec/gst/index
+
+Note: You can also visit the website of the GST Department of your state for help/
+clarifications.
+
+5.2. GST Portal Helpdesk functionalities and how to avail the same
+
+You can raise your grievances or report an issue regarding technical and portal related
+issues on the GST Helpdesk Number- 1800-103-4786. The Helpdesk is active on all days,
+from 9 am to 9 pm. Alternatively, you can make use of the Grievance Redressal Portal for
+GST to lodge your complaints 24X7 and track the status of redressal. You have an option
+of your query being answered in either Hindi, English, Bengali, Marathi, Telugu, Tamil,
+Gujarati, Kannada, Odiya, Malayalam, Punjabi or Assamese.
+
+The Grievance Redressal Portal for GST has been designed for lodging complaints by
+taxpayers. It has been designed in a manner that the user can explain issues faced and
+upload screenshots of pages where they faced the problem, for quick diagnosis and
+redressal of grievances.
+
+Having this portal has the following advantages:
+•
+Enable the user to lodge his complaint and raise tickets himself.
+•
+To provide all required information and reducing to and fro communication between
+Helpdesk and the tax payers, helping to reach a faster resolution.
+•
+Enable the tax payer to check the progress of resolution of his complaint by using the
+ticket number (acknowledgement number generated after a complaint is lodged).
+•
+Check the resolution comments in case the complaint/ticket is closed.
+•
+Based on selection of category/subject and sub-category, portal provides relevant
+FAQ/pages of user manual or a video if available to help the user resolve the problem
+faced by him.
+5.3. How to raise grievance and track status of grievance raised on the Grievance
+Redressal Portal for GST
+
+Helpdesk Link: https://selfservice.gstsystem.in
+When you click on the link, you will see a box.

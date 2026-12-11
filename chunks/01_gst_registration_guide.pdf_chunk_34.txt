@@ -1,0 +1,30 @@
+By using this utility, you can-
+• Verify the authenticity of any GSTIN
+• Verify the GSTIN of a taxpayer issuing manual/ hand written invoices
+• Prevent yourself from associating with vendors using fake GSTIN
+• Avoid a  fraudulent GSTIN
+• Help your suppliers correct any potential error in reporting GSTIN
+
+In order to use this utility, visit the following link:
+https://services.gst.gov.in/services/quicklinks/searchtxp
+
+
+--- Page 19 ---
+Welcome Kit
+
+19 of 33
+
+
+
+
+
+
+
+
+4. Becoming GST Compliant
+
+4.1. Know your GST Returns and file them on time
+
+The basic features of the return mechanism in GST includes electronic filing of returns and
+uploading of invoice level information. The returns mechanism is designed to assist you to
+file returns and avail ITC.

@@ -1,0 +1,40 @@
+Aadhaar
+authentication, photograph and verification of
+original documents and physical verification of
+the PPoB in the home State, where such
+authentication or verification has not already
+been done.
+• Upon verification, registration will be granted
+electronically by the common portal.
+• The application will be rejected electronically if
+the verification is not successful.
+5.
+What
+particulars
+related to PPoB or
+APoB will be shown
+in the registration
+certificate issued to a
+seller
+under
+the
+simplified scheme?
+The registration certificate will contain the details of
+the ECO warehouses declared as the Principal Place
+of Business or Additional Place of Business in that
+State/UT, along with the address of the Principal
+Place of Business in the home State.
+6.
+What will happen if
+the ECO does not
+give its consent to
+have its warehouse
+registered
+as
+the
+PPOB
+or
+APOB
+within 7 days?
+The simplified registration scheme shall be available
+to a seller supplying goods through an ECO only

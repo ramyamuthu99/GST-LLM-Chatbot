@@ -1,0 +1,43 @@
+S. No.
+Question
+Answer
+He shall allow the conveyance and the goods to
+pass through unhindered and shall transmit the
+information, to the officer having jurisdiction
+over the supplier or the recipient, as the case may
+be.
+For example, goods moving from State A to State B are
+intercepted in State C, and an incorrect HSN is noticed
+in the e-way bill. The officer of State C shall allow the
+vehicle to proceed and transmit the information to the
+jurisdictional officer of State A or State B.
+4.
+Where
+no
+information
+relating
+to
+the
+consignment
+has
+been
+furnished
+electronically
+(i.e. no e-way bill has been
+generated), or conveyance
+is
+not
+carrying
+the
+prescribed documents, can
+an officer detain or seize
+goods
+in
+transit
+irrespective of where the
+supplier or recipient is
+located?
+Yes. Where no information relating to the
+consignment has been furnished electronically
+(i.e. no e-way bill has been generated), or the
+person in charge of the conveyance is not carrying

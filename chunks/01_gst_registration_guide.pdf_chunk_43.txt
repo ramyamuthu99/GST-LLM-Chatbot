@@ -1,0 +1,29 @@
+--- Page 23 ---
+Welcome Kit
+
+23 of 33
+
+
+• Please
+select
+the
+major
+head
+(IGST/CGST/SGST/Cess)
+and
+minor
+(TAX/INTEREST/PENALTY/FEES/OTHERS) heads carefully while filling up  the challan for
+payment.
+
+For more details and step by step screenshots of creating challan for payment while filing
+GSTR- 3B, visit the URL provided below:
+https://tutorial.gst.gov.in/userguide/returns/index.htm#t=Create_and_Submit_GSTR
+3B.htm
+
+4.3. ITC Forms
+
+GST is a value added tax and, therefore, you are eligible to avail the Input Tax Credit on
+your inward supplies. The details of your inward supplies  is auto-populated in GSTR-2A
+and needs to be declared in GSTR-3B. However, there are few four specific ITC forms that
+a taxpayer might need to fill up, depending upon registration type or due to certain
+situations as below:

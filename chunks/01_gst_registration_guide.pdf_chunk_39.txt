@@ -1,0 +1,84 @@
+21 of 33
+
+
+GSTR-5
+Return for Non-
+Resident
+Taxable person
+Non-Resident
+Taxable persons
+Monthly
+20th  of the next
+month or within
+seven days of
+the close of the
+business, as
+the case may
+be.
+GSTR- 5A
+Details of supplies
+of OIDAR services
+by a person
+located outside
+India made to
+non-taxable
+persons in India
+OIDAR Service
+Providers
+Monthly
+20th  of next
+month
+GSTR- 6
+Return for Input
+Service
+Distributor
+Input Service
+Distributors
+Monthly
+13th  of next
+month
+GSTR- 7
+Return for tax
+deducted at
+source.
+TDS deductors
+Monthly
+10th  of the next
+month
+GSTR 8
+Statement of tax
+collection at
+source
+e-commerce
+operators (TCS)
+Monthly
+10th  of the next
+month
+GSTR-9
+Annual Return
+All Normal
+Taxpayers
+Annual
+31st  December
+of next financial
+year
+GSTR-9A
+Annual Return
+All composition
+taxpayers
+Annual
+31st  December
+of next financial
+year
+GSTR-9C
+Reconciliation
+Statement
+Normal taxpayers
+having turnover
+exceeding `2 cr as
+amended by
+Government.
+Annual
+31st  December
+of next financial
+year

@@ -1,0 +1,27 @@
+--- Page 20 ---
+Welcome Kit
+
+20 of 33
+
+
+If you are already using the services of an ERP providers such as Tally, SAP, Oracle etc,
+there is a  likelihood that these ERP providers would provide inbuilt solutions in the existing
+ERP systems to generate the return in JSON format which can be uploaded on the portal.
+
+The only way to inform your liability, Input Tax Credit (ITC), and payment status is through
+the GST Returns. Depending upon the kind of GST registration you have, you need to
+comply with timely return filing. It is strongly advised that you file your GST returns before
+the due dates to avoid late fee  and interest.
+The following is an exhaustive list of returns/statements under GST that different categories
+of taxpayers have to file. The information captured by these returns/statements and the
+due date for filing are also indicated-
+
+Return
+Particulars
+To be filed by
+Frequency
+Due date
+GSTR-1
+Details of outward
+supplies of goods
+or services

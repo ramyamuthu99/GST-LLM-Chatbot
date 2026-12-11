@@ -1,0 +1,23 @@
+--- Page 26 ---
+Welcome Kit
+
+26 of 33
+
+
+
+4.4.3. Contents, validity of e-Way bill
+
+• Contents of PART - A of the Form EWB - 01 can't be edited or modified once generated.
+PART - B can be updated with Vehicle details/ RR/Airway Bill etc.
+• Consolidated e-Way Bill can be generated for vehicle carrying multiple consignments.
+• The Validity of e-Way Bill is fixed as one day for every 100 Kms or part thereof and one
+day 20 Kms for over-dimensional cargo. The validity can be extended online within 08
+hours before/ after the expiry.
+• The e-Way Bill with consignment should have the latest vehicle number which is carrying
+the said consignment.
+• The Users can create their own masters like the list of Customers, Suppliers, Products,
+and HSN etc.
+• For detailed User Manual, FAQs, CBT, and Legal Provision on e-Way Bill, go to the URL:
+https://services.gst.gov.in/services/ewaybill/ewaybillsystem.
+
+4.4.4. Blocking of e-Way bill

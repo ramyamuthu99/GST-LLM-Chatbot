@@ -1,0 +1,16 @@
+4.4. E-way Bill System:
+
+E-Way Bill is an Electronic Way bill for movement of goods to be generated on the e-Way
+Bill Portal. A GST registered person cannot transport goods in a vehicle whose taxable
+
+
+--- Page 25 ---
+Welcome Kit
+
+25 of 33
+
+
+value exceeds Rs. 50,000 (Single Invoice/bill/delivery challan) without an e-way bill that is
+generated on https://ewaybillgst.gov.in
+
+4.4.1. Use of E-way Bill

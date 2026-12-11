@@ -1,0 +1,52 @@
+Sr.
+No.
+Name of Company
+Product Name
+Cloud / On-
+prem
+Mobile
+App
+1
+Adaequare Info Private Limited
+uBooks
+Cloud
+YES
+2
+Cygnet Infotech Private Limited
+Cygnet FACE
+On-prem
+NO
+3
+Focus Softnet Private Limited
+FocusLyte
+Cloud
+NO
+4
+IRIS Business Services Limited
+Vyapari
+Cloud
+YES
+5
+Marg ERP Limited
+Marg GST pro
+On-prem
+YES
+6
+Relyon Softech Limited
+Saral Accounts
+On-prem
+YES
+7
+Seshaasai Business Forms Private
+Limited
+GenieBooks
+Cloud
+YES
+8
+Zoho Corporation Private Limited
+Zoho Books
+Cloud
+YES
+
+
+3.3. GST Suvidha Providers (GSPs): Who they are and what do they provide?

@@ -1,0 +1,12 @@
+Meaning of blocking: The blocking of E Way Bill generation means disabling taxpayer from
+generating E Way Bill (EWB), in case of non-filing of 2 or more consecutive GSTR 3B Return
+on GST Portal.
+Example: Taxpayers who have not filed their GSTR-3B return for the months of September
+2019 and October 2019, their EWB generation facility is blocked from 2nd December, 2019.
+For GSTINs whose EWB generation facility is blocked, EWB can’t be generated either by
+the taxpayer or by their counter-party (whether as supplier or recipient) or the transporter.
+Effect on already generated EWB: In case of blocked GSTINs, EWBs already generated
+and facilities in respect of these EWBs such as updating the vehicle or transporter details
+or extending the validity of EWB will not be impacted.
+Unblocking of EWB generation facility: The EWB generation facility would be
+automatically unblocked in the event of filing of their GSTR 3B return for the default

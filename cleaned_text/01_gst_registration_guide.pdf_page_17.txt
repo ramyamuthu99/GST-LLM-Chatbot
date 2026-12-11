@@ -1,0 +1,75 @@
+Welcome Kit
+
+17 of 33
+
+
+generation of invoices, preparation of GST and Income Tax returns for free, while, additional
+feature like, bank reconciliation, account receivable etc. would be chargeable.
+
+The list of Accounting and Billing Software products that are being made available free of
+cost to all taxpayers (of annual turnover upto `1.5 crore) is given below:
+
+Sr.
+No.
+Name of Company
+Product Name
+Cloud / On-
+prem
+Mobile
+App
+1
+Adaequare Info Private Limited
+uBooks
+Cloud
+YES
+2
+Cygnet Infotech Private Limited
+Cygnet FACE
+On-prem
+NO
+3
+Focus Softnet Private Limited
+FocusLyte
+Cloud
+NO
+4
+IRIS Business Services Limited
+Vyapari
+Cloud
+YES
+5
+Marg ERP Limited
+Marg GST pro
+On-prem
+YES
+6
+Relyon Softech Limited
+Saral Accounts
+On-prem
+YES
+7
+Seshaasai Business Forms Private
+Limited
+GenieBooks
+Cloud
+YES
+8
+Zoho Corporation Private Limited
+Zoho Books
+Cloud
+YES
+
+
+3.3. GST Suvidha Providers (GSPs): Who they are and what do they provide?
+
+A GST Suvidha Providers (GSP) is a service provider who helps the taxpayer to comply
+with the provisions of the GST law through its web platform.
+Under the GST Suvidha Providers (GSP) ecosystem, the taxpayer, via his choice of third-
+party applications, which provide all user interfaces and convenience via desktop, mobile,
+other interfaces, can interact with the GST system. It means a taxpayer need not come to
+the GST Portal; rather a third party application being used by him will connect with the GST
+system.
+These GSPs provide the taxpayers with invoice data upload, download data on inward
+supplies (receipts or purchase) in the form of GSTR-2A, do matching of inward supplies
+made with details downloaded from GST portal, finalize the same, based on his own
+purchase (inward supply data) and file returns, in addition to maintaining their individual

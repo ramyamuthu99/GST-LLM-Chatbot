@@ -1,0 +1,3 @@
+automatically unblocked in the event of filing of their GSTR 3B return for the default
+period(s), reducing the default period to less than 2 consecutive tax periods. The blocking
+will be automatically lifted on the EWB system next day.

@@ -1,0 +1,37 @@
+Welcome Kit
+
+14 of 33
+
+
+• Annual Return
+• Quarterly payment of tax
+Under this scheme, a registered taxable person, whose PAN based aggregate turnover
+does not exceed Rs. 1.5 crores in the preceding financial year, if dealing in Goods only
+(special category States decide about the composition limit in their respective States i.e.
+Manipur, Mizoram, Nagaland, Tripura, Arunachal, Meghalaya, Sikkim & Uttarakhand have
+a limit of Rs. 75 lakh) and Rs 50 Lakh, if dealing in supply of services or mixed supplies
+(across all States/UTs), may opt for the scheme.
+
+A taxpayer registered under composition scheme has to pay an amount equal to certain
+fixed percentage of his turnover as tax to the government. This tax has to be paid on
+quarterly basis. Such taxpayer does not have to maintain elaborate accounts and records
+and has to file a simple annual return in FORM GSTR-4 and pay taxes quarterly through
+FORM GST CMP-08.
+However, upon opting this scheme, you cannot issue taxable invoice under GST law and
+can neither collect GST from your customers nor can claim Input Tax credit on your
+purchases nor can make inter-State supplies.
+For more details on the Composition Scheme, please visit the following URL:
+http://cbic.gov.in/resources//htdocs-
+cbec/gst/Composition%20Levy%20Scheme.pdf
+
+Conditions & Restrictions under the scheme: A person opting for the scheme has to
+adhere to the following conditions:
+• Issue bill of supply in the prescribed manner
+• Pay all taxes on inward supplies, including taxes to be paid on reverse charge basis
+• Can’t claim input tax credit on inward supplies
+• Mention the words “composition taxable person” on every notice board or signboard
+displayed at a prominent place at his place of business.
+• Withdraw from the scheme, if he/she becomes in-eligible
+• Can’t undertake inter-State supplies
+• The composition scheme cannot be opted in the middle of the Financial Year by
+taxpayers already registered with GST as Normal taxpayer.

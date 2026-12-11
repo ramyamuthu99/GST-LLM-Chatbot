@@ -1,0 +1,21 @@
+1.1.1. Case 1: You remember your password but don’t recall the username-
+
+• Go to GST portal www.gst.gov.in
+• Click on login button.
+• You can find “Forgot Username” button at the bottom of the page, click on the same.
+• The next page will open. On that page, submit your GST Registration Number (GSTIN) or
+any Provisional ID or UIN. Then, click on “Generate OTP” button.
+• You will receive an OTP on your registered mobile number and registered email ID.
+• Enter your OTP in the given space and click on the ‘Submit’ button.
+• You will receive your USER ID in your email.
+
+1.1.2. Case 2: You have forgotten your password-
+
+• Go to GST portal www.gst.gov.in
+• Click on login button.
+
+
+--- Page 5 ---
+Welcome Kit
+
+5 of 33

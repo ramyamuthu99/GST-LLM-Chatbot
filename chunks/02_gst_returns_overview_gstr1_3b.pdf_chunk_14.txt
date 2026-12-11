@@ -1,0 +1,19 @@
+--- Page 10 ---
+267
+An overview of GSTR-1, GSTR-2 and GSTR-3
+The population of these returns is explained by the following
+graphic:
+NOTE:
+1.
+Taxpayer’s GSTR2 is auto-populated from the
+Suppliers’ GSTR-1s
+2.
+Taxpayer’s GSTR3 is significantly auto-populated
+from his/her’s GSTR1 and GSTR2
+ReturnFilingMilestones:
+ITC Matching and Auto-Reversal:
+1.
+It is a mechanism to prevent revenue leakage and to
+facilitate availment of eligible and rightful ITC by
+taxpayers .
+Returns in GST

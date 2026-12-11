@@ -1,0 +1,23 @@
+the application, and no clerical errors are
+made.
+2. The data being filled in the refund
+application must match the data filled in
+the returns or other documents such as
+shipping bill by the applicant.
+3. Validation failures can be avoided by
+ensuring that data matching across
+various documentary compliances is
+maintained.
+4. The refund application must be checked
+properly before submission to avoid
+errors at the time of filing.
+5. The claimant must ensure that ineligible
+ITC (such as ITC restricted under section
+17(5) of the CGST Act, 2017) is not being
+taken into account for the purpose of
+refund calculation.
+6. The claimant must ensure that any
+reversal of input tax credit required
+under rule 42 or rule 43 of the CGST
+Rules, 2017 is carried out as prescribed
+under the said rules.

@@ -1,0 +1,34 @@
+Page 38 of 47
+
+Q5.
+What is meant by a “foreign company” for the purposes of the proposed
+exemption?
+Ans. “Foreign company” would have the same meaning assigned to it under section
+2(42) of the Companies Act, 2013.
+Q6.
+What will be the treatment of the GST liability for the past period?
+Ans. For the past period, the GST treatment of such transactions will be regularised on
+an “as is where is” basis since the exemption will come into effect from the date specified
+in the relevant notification. This means that the tax position already adopted by the
+taxpayers for the past period will be accepted; In cases where the GST was paid, no refund
+of such amount will be allowed.
+Q7.
+Does the exemption for foreign shipping lines bring parity with the treatment
+of foreign airlines?
+Ans. Yes. The exemption brings parity in the GST treatment of foreign shipping lines
+and foreign airlines in respect of services received by their Indian establishments from
+their overseas establishments, where such services are provided without consideration,
+subject to the prescribed conditions.
+(C) Electric Vehicle (EV) passenger transport / rental services
+Q8.
+Whether the GST treatment of passenger transportation services by electric
+vehicles and rental services (with operator) of electric vehicles for passenger/goods
+transport were earlier different from the corresponding services using conventional
+motor vehicles?
+Ans. The earlier GST provisions for passenger transportation services and rental
+services of vehicles (with operator) linked the prescribed rate options to cases where the
+cost of fuel was included in the consideration. Since electricity used for charging an
+electric vehicle is not regarded as “fuel”, the same rate options were not available for EV-
+based passenger transportation and rental services. This resulted in differential GST
+treatment for otherwise similar services, based solely on the fact whether the vehicle was
+powered by conventional fuel or electricity.

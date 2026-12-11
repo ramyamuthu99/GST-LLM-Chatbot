@@ -1,0 +1,71 @@
+Page 18 of 47
+
+18.
+How will my refund of
+excess
+balance
+in
+the
+electronic cash ledger be
+processed now?
+Refund of excess balance in the electronic cash
+ledger will be processed in a fully automated
+manner by the common portal itself.
+19.
+Will there be any role of the
+officer in refund of excess
+cash balance in electronic
+cash ledger?
+No. Such a refund will be processed without
+requiring any intervention by a tax officer.
+20.
+Will I be able to file my
+refund application if I have
+not yet filed my GST return?
+Before filing a refund application, it must be
+ensured that all returns that are due to be filed
+on or before the date of the refund application
+have in fact been filed by the registered person.
+For example, if refund application is being filed
+on the 3rd of April, 2026 the returns for the
+month of February, 2026 should have been filed.
+21.
+Is there a need to submit any
+documents physically with
+the jurisdictional officer?
+No. There is no need to submit physical
+documents separately as the refund process is
+presently fully electronic. All statements,
+declarations, undertakings, and supporting
+documents are to be uploaded on the common
+portal at the time of filing.
+Even after this amendment, there is no need to
+submit these documents physically to the
+jurisdictional officer.
+22.
+Will the new form increase
+my compliance burden?
+No, the updated refund form does not increase
+compliance burden. Information that was
+hitherto required to be uploaded in scanned
+form will now be captured within the
+application itself, enabling system-based data
+matching. This makes the refund process more
+predictable, smooth, and transparent, thereby
+benefitting the taxpayer.
+23.
+Do I need to submit invoices
+at the time of filing of
+refund?
+No. As mentioned in para 36 of circular No.
+125/44/2019-GST dated 18.11.2019, there is no
+need to submit invoices (either original or
+duplicate) along with the refund claim.
+24.
+Will my shipping bill and
+export payment details be
+verified automatically?
+Yes. In Phase II, for refunds on account of zero-
+rated supplies, the system will be integrated
+with ICEGATE (for shipping bill and bill of
+export details), with EDPMS of the RBI (for

@@ -1,0 +1,37 @@
+Welcome Kit
+
+26 of 33
+
+
+
+4.4.3. Contents, validity of e-Way bill
+
+• Contents of PART - A of the Form EWB - 01 can't be edited or modified once generated.
+PART - B can be updated with Vehicle details/ RR/Airway Bill etc.
+• Consolidated e-Way Bill can be generated for vehicle carrying multiple consignments.
+• The Validity of e-Way Bill is fixed as one day for every 100 Kms or part thereof and one
+day 20 Kms for over-dimensional cargo. The validity can be extended online within 08
+hours before/ after the expiry.
+• The e-Way Bill with consignment should have the latest vehicle number which is carrying
+the said consignment.
+• The Users can create their own masters like the list of Customers, Suppliers, Products,
+and HSN etc.
+• For detailed User Manual, FAQs, CBT, and Legal Provision on e-Way Bill, go to the URL:
+https://services.gst.gov.in/services/ewaybill/ewaybillsystem.
+
+4.4.4. Blocking of e-Way bill
+
+Meaning of blocking: The blocking of E Way Bill generation means disabling taxpayer from
+generating E Way Bill (EWB), in case of non-filing of 2 or more consecutive GSTR 3B Return
+on GST Portal.
+Example: Taxpayers who have not filed their GSTR-3B return for the months of September
+2019 and October 2019, their EWB generation facility is blocked from 2nd December, 2019.
+For GSTINs whose EWB generation facility is blocked, EWB can’t be generated either by
+the taxpayer or by their counter-party (whether as supplier or recipient) or the transporter.
+Effect on already generated EWB: In case of blocked GSTINs, EWBs already generated
+and facilities in respect of these EWBs such as updating the vehicle or transporter details
+or extending the validity of EWB will not be impacted.
+Unblocking of EWB generation facility: The EWB generation facility would be
+automatically unblocked in the event of filing of their GSTR 3B return for the default
+period(s), reducing the default period to less than 2 consecutive tax periods. The blocking
+will be automatically lifted on the EWB system next day.

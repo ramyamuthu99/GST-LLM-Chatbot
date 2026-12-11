@@ -1,0 +1,13 @@
+The GST Common Portal allows you to designate persons (including yourself) as authorized
+signatories. It enables the authorized signatories to sign and file returns as well as make
+payments – all online. Any person, registered on the ‘Authorized Person’ tab of the GST
+Common Portal for your business enterprise, can sign and file GST returns on your behalf,
+using digital signature certificates (DSC).
+A Digital Signature Certificate (DSC) replaces a hand-written signature and authenticates
+your identity electronically. It also provides you with a high level of security for your online
+transactions by ensuring absolute privacy of the information exchanged using a digital
+certificate. You can use certificates to encrypt information such that only the intended
+recipient can read it. You can digitally sign information to assure the recipient that it has
+not been changed in transit, and also verify your identity as the sender of the message.
+DSC is mandatory in case taxpayer is a
+•

@@ -1,0 +1,74 @@
+Page 17 of 47
+
+risk‑based
+framework
+and
+applicable
+provisions.
+14.
+What is the process to be
+followed in cases where a
+refund application is found
+to have deficiencies?
+1. In refund applications which are found to
+have deficiencies, proper officer issues a
+deficiency memo in FORM GST RFD-03.
+After a deficiency memo has been issued, the
+refund application would not be further
+processed, and a fresh application would
+have to be filed by the applicant on the
+portal.
+2. Any amount of input tax credit/cash debited
+from electronic credit/ cash ledger at the
+time of filing of refund application would be
+re-credited
+automatically
+once
+the
+deficiency memo has been issued.
+3. The applicant is required to rectify the
+deficiencies highlighted in deficiency memo
+and
+file
+fresh
+refund
+application
+electronically in FORM GST RFD-01 again
+for the same period.
+15.
+Can a deficiency memo be
+issued
+after
+acknowledgement?
+Once an acknowledgement has been issued in
+relation to a refund application, no deficiency
+memo, on any grounds, can be subsequently
+issued for the said application.
+16.
+What happens if my refund
+is not sanctioned within the
+statutory timeline?
+If a refund is not sanctioned within the statutory
+time limit, the refund applicant becomes
+entitled to interest on delayed refund for the
+period of delay beyond 60 days as per the
+provisions of section 56 of the CGST Act, 2017.
+17.
+How will the refund be
+granted for inverted duty
+structure claims in Phase II?
+In Phase II, the refund application will be
+acknowledged automatically by the system
+after validation of information furnished in the
+refund application. Ninety per cent of the
+claimed
+amount
+will
+be
+sanctioned
+as
+provisional refund automatically by the system
+based on risk evaluation, with the payment
+order issued in FORM GST RFD-05. Thereafter,
+the refund application will be processed by the
+tax officer for issuance of final refund order.

@@ -1,0 +1,34 @@
+2.
+How should I apply for
+cancellation of my GST
+registration?
+1. You can submit your application online in FORM
+GST REG-16 by following these steps:
+• Go
+to
+the
+official
+GST
+Portal
+https://www.gst.gov.in/ and log in using your valid
+credentials.
+• Go to Services > Registration > Application for
+Cancellation of Registration (FORM GST REG-
+16).
+• Provide the reason for cancellation, the date from
+which you want the registration to be cancelled,
+details of your closing stock, and any tax
+liabilities associated with it.
+• Submit the Application- Verify the details using a
+Digital Signature Certificate (DSC) or Electronic
+Verification Code (EVC) and submit the form
+2. Once submitted, an ARN (Application Reference
+Number) will be generated. You can track the status
+on the portal.
+3.
+Is there any specific time
+limit in which I should
+apply for cancellation of
+my GST registration?
+1. Yes, you should file an application for cancellation of
+your registration within 30 days of occurrence of

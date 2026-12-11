@@ -1,0 +1,24 @@
+Similarly, your GST registered vendors will provide GST-compliant inward supply invoices
+to you.
+A tax invoice is generally issued to charge the tax and pass on the input tax credit. A GST
+Invoice must have the following mandatory fields-
+1. Invoice number and date:
+•
+The tax invoice should be numbered consecutively;
+•
+The consecutive serial number should not exceed 16 characters;
+•
+The consecutive serial number may contain alphabets or numerals or
+special characters- hyphen or dash and slash symbolised as “-” and “/”
+respectively, and any combination thereof;
+•
+The consecutive serial number should be unique for a financial year;
+2. Customer name
+3. Shipping and billing address
+4. Customer and taxpayer’s GSTIN (if registered) **
+5. Place of supply
+6. HSN code
+7. Item details i.e. description, quantity (number), unit (meter, kg etc.), total value
+8. Taxable value and discounts
+9. Rate and amount of taxes i.e. CGST/ SGST/ IGST/Cess
+10. Whether GST is payable on reverse charge basis

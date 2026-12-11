@@ -1,0 +1,6 @@
+financial year i.e. before filing the first GSTR-1 of the financial year.
+All the returns/statements are to be filed online. Returns can be filed using any of the
+following methods:
+1. GST portal (www.gst.gov.in )
+2. Offline utilities provided on GST portal.
+3. GST Suvidha Providers (GSPs).

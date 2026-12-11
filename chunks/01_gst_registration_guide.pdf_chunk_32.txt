@@ -1,0 +1,19 @@
+3.3. GST Suvidha Providers (GSPs): Who they are and what do they provide?
+
+A GST Suvidha Providers (GSP) is a service provider who helps the taxpayer to comply
+with the provisions of the GST law through its web platform.
+Under the GST Suvidha Providers (GSP) ecosystem, the taxpayer, via his choice of third-
+party applications, which provide all user interfaces and convenience via desktop, mobile,
+other interfaces, can interact with the GST system. It means a taxpayer need not come to
+the GST Portal; rather a third party application being used by him will connect with the GST
+system.
+These GSPs provide the taxpayers with invoice data upload, download data on inward
+supplies (receipts or purchase) in the form of GSTR-2A, do matching of inward supplies
+made with details downloaded from GST portal, finalize the same, based on his own
+purchase (inward supply data) and file returns, in addition to maintaining their individual
+
+
+--- Page 18 ---
+Welcome Kit
+
+18 of 33

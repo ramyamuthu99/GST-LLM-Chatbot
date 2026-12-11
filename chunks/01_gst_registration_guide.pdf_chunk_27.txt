@@ -1,0 +1,11 @@
+A taxpayer registered under composition  scheme has to pay an amount equal to certain
+fixed percentage of his turnover as tax to the government. This tax has to be paid on
+quarterly basis. Such taxpayer does not have to maintain elaborate accounts and records
+and has to file a simple annual return in FORM GSTR-4 and pay taxes quarterly through
+FORM GST CMP-08.
+However, upon opting  this scheme, you cannot issue taxable invoice under GST law and
+can neither collect GST from your customers nor can claim Input Tax credit on your
+purchases nor can make inter-State supplies.
+For more details on the Composition Scheme, please visit the following URL:
+http://cbic.gov.in/resources//htdocs-
+cbec/gst/Composition%20Levy%20Scheme.pdf

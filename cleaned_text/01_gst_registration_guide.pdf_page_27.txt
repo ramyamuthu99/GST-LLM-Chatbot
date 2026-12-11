@@ -1,0 +1,29 @@
+Welcome Kit
+
+27 of 33
+
+
+Immediate updation of Status at EWB Portal: For immediate updation of the status the
+taxpayer can go to the EWB portal and select the option "Search Update Block Status",
+enter their GSTIN and use Update Option to get themselves unblocked on GST portal,
+provided GSTR-3B return has already been filed for the default period(s).
+Unblocking by Tax Official: EWB generation facility can also be restored by the
+jurisdictional tax official on basis of representation by a taxpayer. The tax officials will issue
+an order, for accepting or rejecting such requests of the taxpayers. In case he accepts the
+request, the facility will get restored for the period specified in the order.
+Effect on Transporter registered on EWB Portal: Transporters enrolled in EWB Portal,
+but not registered on GST portal, will not be impacted. However, the transporters registered
+on GST Portal, if blocked on non-filing of two or more GSTR 3B returns, cannot use their
+GSTIN as Consignor, Consignee or transporter to generate EWB and update transporter
+details.
+Frequently
+Asked
+Questions:
+FAQ
+can
+be
+accessed
+via
+link
+https://tutorial.gst.gov.in/userguide/returns/index.htm#t=FAQs_unblockingewaybill.
+htm

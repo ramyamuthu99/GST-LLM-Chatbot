@@ -1,0 +1,26 @@
+State or Union territory where either the supplier
+or the recipient is located. No inspection,
+detention and seizure of goods/ conveyance can
+be done by transit states.
+For example, M/s X of State A supplies goods to M/s
+Y of State B, and the goods move through State C.
+Officers of State A (the supplier's State) or State B (the
+recipient's State) may intercept, inspect, detain or
+seize the goods. Officers of State C shall not exercise
+these powers, as neither the supplier nor the recipient
+is located there.
+In case of an intra-State supply, where both the
+supplier and the recipient are located in State A, only
+officers of State A may exercise these powers.
+3.
+What action can be taken
+by the officer of a transit
+State
+where,
+on
+verification of documents,
+a contravention is noticed?
+The officer of a State or Union territory where
+neither the supplier nor the recipient is located
+shall not undertake any inspection, detention or
+seizure of the goods or the conveyance.
